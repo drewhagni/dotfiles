@@ -1,0 +1,204 @@
+{
+  "security.workspace.trust.untrustedFiles": "open",
+  "workbench.startupEditor": "none",
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.fontFamily": "Fira, Menlo, Monaco, 'Courier New', monospace",
+  "window.autoDetectColorScheme": true,
+  "css.completion.completePropertyWithSemicolon": false,
+  "scss.completion.completePropertyWithSemicolon": false,
+  "sync.autoUpload": true,
+  "sync.quietSync": true,
+  "peacock.favoriteColors": [
+    {
+      "name": "Angular Red",
+      "value": "#dd0531"
+    },
+    {
+      "name": "Azure Blue",
+      "value": "#007fff"
+    },
+    {
+      "name": "JavaScript Yellow",
+      "value": "#f9e64f"
+    },
+    {
+      "name": "Mandalorian Blue",
+      "value": "#1857a4"
+    },
+    {
+      "name": "Node Green",
+      "value": "#215732"
+    },
+    {
+      "name": "React Blue",
+      "value": "#61dafb"
+    },
+    {
+      "name": "Something Different",
+      "value": "#832561"
+    },
+    {
+      "name": "Svelte Orange",
+      "value": "#ff3d00"
+    },
+    {
+      "name": "Vue Green",
+      "value": "#42b883"
+    }
+  ],
+  "peacock.affectActivityBar": false,
+  "peacock.affectAccentBorders": false,
+  "peacock.affectStatusBar": false,
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.wordWrap": "on",
+  "editor.smoothScrolling": true,
+  "html.hover.references": false,
+  "less.hover.references": false,
+  "css.hover.references": false,
+  "gitlens.hovers.currentLine.over": "line",
+  "gitlens.hovers.autolinks.enabled": false,
+  "gitlens.hovers.autolinks.enhanced": false,
+  "gitlens.hovers.enabled": false,
+  "editor.minimap.enabled": false,
+  "bracketPairColorizer.depreciation-notice": false,
+  "editor.bracketPairColorization.enabled": true,
+  "workbench.colorTheme": "Mariana Pro (Cool)",
+  "sync.removeExtensions": false,
+  "tailwindCSS.lint.invalidTailwindDirective": "warning",
+  "tailwindCSS.emmetCompletions": true,
+  "tailwindCSS.lint.invalidApply": "ignore",
+  "tailwindCSS.lint.invalidScreen": "warning",
+  "tailwindCSS.lint.invalidVariant": "warning",
+  "css.lint.emptyRules": "ignore",
+  "css.lint.unknownAtRules": "ignore",
+  "css.lint.unknownProperties": "ignore",
+  "css.lint.validProperties": [
+    "@layer",
+    "@apply"
+  ],
+  "css.lint.vendorPrefix": "ignore",
+  "scss.lint.emptyRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "editor.find.seedSearchStringFromSelection": "never",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "languageStylus.useSeparator": false,
+  "[stylus]": {
+    "editor.tabSize": 2
+  },
+  "workbench.sideBar.location": "right",
+  "html-css-class-completion.enableEmmetSupport": true,
+  "css.validate": false,
+  "[css]": {
+    "emmet.triggerExpansionOnTab": true
+  },
+  "emmet.includeLanguages": {
+    "postcss": "css",
+    "mdx": "html"
+  },
+  "emmet.showSuggestionsAsSnippets": true,
+  "emmet.triggerExpansionOnTab": true,
+  "html.validate.styles": false,
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "replace-curly-quotes.format.enable": true,
+  "svelte.enable-ts-plugin": true,
+  "todohighlight.isEnable": false,
+  "better-comments.highlightPlainText": true,
+  "better-comments.tags": [
+    {
+      "tag": "!",
+      "color": "#FF2D00",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "?",
+      "color": "#3498DB",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "//",
+      "color": "#474747",
+      "strikethrough": true,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "todo",
+      "color": "#FF8C00",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "task",
+      "color": "#FF8C00"
+    },
+    {
+      "tag": "note",
+      "color": "#FF8C00"
+    },
+    {
+      "tag": "section",
+      "color": "#FF8C00"
+    },
+    {
+      "tag": "logic",
+      "color": "#FF8C00"
+    },
+    {
+      "tag": "*",
+      "color": "#98C379",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    }
+  ],
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+  "tailwind-fold.autoFold": false,
+  "tailwind-fold.foldStyle": "QUOTES",
+  "tailwind-fold.unfoldIfLineSelected": true,
+  "tailwind-fold.showTailwindImage": false,
+  "scss.hover.references": false,
+  "scss.hover.documentation": false,
+  "editor.codeLens": false,
+  "javascript.format.semicolons": "remove",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "chat.editing.alwaysSaveWithGeneratedChanges": true,
+  "cursor.cpp.disabledLanguages": [
+    "plaintext",
+    "markdown",
+    "scminput"
+  ],
+  "workbench.preferredDarkColorTheme": "GitHub Dark",
+  "colorize.decoration_type": "dot",
+  "editor.colorDecoratorsActivatedOn": "click",
+  "workbench.editorAssociations": {
+    "*.svg": "default"
+  },
+  "application.shellEnvironmentResolutionTimeout": 30,
+  "workbench.preferredLightColorTheme": "Cursor Dark Midnight"
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "key": "shift+enter",
+    "command": "cursorEnd",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "cmd+enter",
+    "command": "editor.action.insertSnippet",
+    "when": "editorTextFocus",
+    "args": {
+      "name": "create_block"
+    }
+  },
+  {
+    "key": "cmd+enter",
+    "command": "editor.action.insertSnippet",
+    "when": "editorTextFocus && editorLangId == 'stylus'",
+    "args": {
+      "name": "new_styl_ruleset"
+    }
+  },
+  {
+    "key": "alt+enter",
+    "command": "editor.action.insertLineAfter",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+enter",
+    "command": "extension.multiCommand.execute",
+    "when": "editorTextFocus && editorLangId == 'stylus'",
+    "args": {
+      "sequence": [
+        "editor.action.insertLineAfter",
+        "editor.action.insertLineAfter",
+        "cursorHome"
+      ]
+    }
+  },
+  {
+    "key": "cmd+shift+enter",
+    "command": "editor.action.insertLineAfter",
+    "when": "editorTextFocus && editorLangId == 'stylus'"
+  },
+  {
+    "key": "ctrl+`",
+    "command": "workbench.action.terminal.focus"
+  },
+  {
+    "key": "ctrl+`",
+    "command": "workbench.action.focusActiveEditorGroup",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "ctrl+up",
+    "command": "editor.action.moveLinesUpAction",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "ctrl+down",
+    "command": "editor.action.moveLinesDownAction",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "ctrl+down",
+    "command": "notebook.cell.moveDown",
+    "when": "notebookEditorFocused && !inputFocus"
+  },
+  {
+    "key": "ctrl+down",
+    "command": "history.showNext",
+    "when": "historyNavigationForwardsEnabled && historyNavigationWidget && !suggestWidgetVisible"
+  },
+  {
+    "key": "ctrl+down",
+    "command": "scm.forceViewNextCommit",
+    "when": "scmRepository"
+  },
+  {
+    "key": "ctrl+down",
+    "command": "showNextParameterHint",
+    "when": "editorFocus && parameterHintsMultipleSignatures && parameterHintsVisible"
+  },
+  // {
+  //   "key": "alt+down",
+  //   "command": "incrementor.decrementByOne"
+  // },
+  // {
+  //   "key": "shift+alt+down",
+  //   "command": "incrementor.decrementByTen"
+  // },
+  // {
+  //   "key": "ctrl+alt+down",
+  //   "command": "incrementor.decrementByTenth"
+  // },
+  // {
+  //   "key": "alt+up",
+  //   "command": "incrementor.incrementByOne"
+  // },
+  // {
+  //   "key": "shift+alt+up",
+  //   "command": "incrementor.incrementByTen"
+  // },
+  // {
+  //   "key": "ctrl+alt+up",
+  //   "command": "incrementor.incrementByTenth"
+  // },
+  {
+    "key": "shift+cmd+down",
+    "command": "editor.emmet.action.balanceIn"
+  },
+  {
+    "key": "shift+cmd+up",
+    "command": "editor.emmet.action.balanceOut"
+  },
+  {
+    "key": "cmd+i",
+    "command": "composerMode.agent"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "-workbench.action.chat.newChat",
+    "when": "chatIsEnabled && inChat && chatLocation != 'editing-session'"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "-workbench.action.chat.newEditSession",
+    "when": "chatEditingParticipantRegistered && chatIsEnabled && inChat && chatLocation == 'editing-session'"
+  },
+  {
+    "key": "cmd+;",
+    "command": "expandLineSelection",
+    "when": "editorFocus"
+  },
+  {
+    "key": "cmd+;",
+    "command": "expandLineSelection",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "ctrl+alt+cmd+l",
+    "command": "editor.cpp.toggle"
+  },
+  {
+    "key": "shift+cmd+down",
+    "command": "extension.decrementSelection"
+  },
+  {
+    "key": "alt+up",
+    "command": "editor.emmet.action.incrementNumberByOne"
+  },
+  {
+    "key": "shift+alt+up",
+    "command": "editor.emmet.action.incrementNumberByTen"
+  },
+  {
+    "key": "alt+cmd+up",
+    "command": "editor.emmet.action.incrementNumberByOneTenth"
+  },
+  {
+    "key": "alt+down",
+    "command": "editor.emmet.action.decrementNumberByOne"
+  },
+  {
+    "key": "alt+cmd+down",
+    "command": "editor.emmet.action.decrementNumberByOneTenth"
+  },
+  {
+    "key": "shift+alt+down",
+    "command": "editor.emmet.action.decrementNumberByTen"
+  }
+]

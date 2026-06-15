@@ -1,0 +1,11 @@
+# This is Git's per-user configuration file.
+[user]
+	# Set via: git config --global user.name "Your Name"
+	# Set via: git config --global user.email "you@example.com"
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[init]
+	defaultBranch = main
